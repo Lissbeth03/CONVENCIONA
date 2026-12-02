@@ -35,12 +35,23 @@ class Emprendimiento:
 
     def agregar_experiencia(self, experiencia):
         self.experiencias.append(experiencia)
+ feature/mejorar-experiencias
+        print("Experiencia agregada correctamente.")    
+
+
+    def mostrar_experiencias(self):
+    print("Experiencias de", self.nombre)
+
+    for experiencia in self.experiencias:
+        print("-", experiencia.nombre)   
+
         print("Experiencia agregada correctamente.")
 
     def mostrar_experiencias(self):
         print("Experiencias de", self.nombre + ":")
         for experiencia in self.experiencias:
             print("-", experiencia.nombre)
+ main
 
 
 class Experiencia:
@@ -129,3 +140,10 @@ emprendimiento2.mostrar_experiencias()
 print("\n--- EXPERIENCIA 2 ---")
 experiencia2.mostrar_detalle()
 experiencia2.solicitar_informacion()
+
+
+print("\n--- EXPERIENCIAS DEL EMPRENDIMIENTO 1 ---")
+emprendimiento1.mostrar_experiencias()
+
+print("\n--- EXPERIENCIAS DEL EMPRENDIMIENTO 2 ---")
+emprendimiento2.mostrar_experiencias()
